@@ -1,0 +1,10 @@
+---
+- hosts: webservers
+  become: true
+  tasks:
+     - name: Create a multiple directories
+       file: path=/home/{{ item }} state=directory
+       with_items:
+         - vn1
+         - vn2
+         - vn3

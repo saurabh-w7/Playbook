@@ -1,0 +1,6 @@
+-hosts: all
+vars:
+ name: batch
+ tasks:
+    -name: Ansible Basic Variable Example
+     debug: msg="Hello {{ name }} Welcome to Ansible"
